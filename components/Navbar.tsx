@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ThemeToggle from "./ThemeToggle";
 
 const links = [
   { label: "About", href: "/about" },
@@ -30,6 +31,7 @@ export default function Navbar() {
             </Link>
           ))}
         </div>
+        <ThemeToggle />
       </nav>
     </header>
   );
