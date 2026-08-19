@@ -1,3 +1,37 @@
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "About",
+  description:
+    "Learn about Neil John Gonzales, a CMS and Full-Stack Web Developer with experience across enterprise CMS platforms, digital experience, web development, and engineering delivery.",
+  keywords: [
+    "Neil John Gonzales",
+    "CMS Developer",
+    "Full-Stack Web Developer",
+    "Drupal Developer",
+    "Sitecore Developer",
+    "Digital Experience Specialist",
+    "Enterprise CMS",
+    "Web Developer Philippines",
+  ],
+  alternates: {
+    canonical: "/about",
+  },
+  openGraph: {
+    title: "About | Neil John Gonzales",
+    description:
+      "CMS and Full-Stack Web Developer with experience across enterprise CMS, digital experience, web development, and engineering delivery.",
+    url: "/about",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About | Neil John Gonzales",
+    description:
+      "CMS and Full-Stack Web Developer specializing in enterprise CMS, digital experience, and web development.",
+  },
+};
+
 export default function AboutPage() {
   return (
     <main>
@@ -13,7 +47,7 @@ export default function AboutPage() {
           </h1>
 
           <p className="mt-6 text-lg leading-8 text-zinc-600 dark:text-zinc-300 sm:mt-8 sm:text-xl sm:leading-9">
-            I'm Neil John Gonzales, a CMS and Full-Stack Web Developer with
+            I&apos;m Neil John Gonzales, a CMS and Full-Stack Web Developer with
             professional experience working with enterprise digital
             experience platforms and web technologies.
           </p>
@@ -128,9 +162,9 @@ export default function AboutPage() {
             </h2>
 
             <p className="mt-5 max-w-2xl text-sm leading-7 text-zinc-600 dark:text-zinc-300 sm:mt-6 sm:text-base sm:leading-8">
-              I'm particularly interested in roles involving enterprise CMS,
-              digital experience platforms, web development, and technical
-              delivery.
+              I&apos;m particularly interested in roles involving enterprise
+              CMS, digital experience platforms, web development, and
+              technical delivery.
             </p>
           </div>
         </div>

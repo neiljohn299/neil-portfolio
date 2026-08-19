@@ -2,22 +2,22 @@ const cmsPlatforms = [
   {
     name: "Sitecore",
     description:
-      "Enterprise CMS operations, implementation support, QA, troubleshooting, and multi-region delivery.",
+      "Enterprise CMS operations, implementation support, QA, troubleshooting, content management, and multi-region digital delivery.",
   },
   {
     name: "Drupal",
     description:
-      "Enterprise development, production support, migrations, CI/CD, AWS, and full-stack integration.",
+      "Enterprise Drupal development, production support, CMS migrations, CI/CD, AWS environments, PHP, and full-stack integration.",
   },
   {
     name: "WordPress",
     description:
-      "Enterprise website support, upgrades, PHP, SQL, and production environments.",
+      "Enterprise website development and support, platform upgrades, PHP, SQL, troubleshooting, and production environment management.",
   },
   {
     name: "AEM",
     description:
-      "Experience participating in enterprise AEM-to-Drupal migration activities.",
+      "Enterprise Adobe Experience Manager exposure through AEM-to-Drupal migration activities, supporting cross-platform CMS transition and delivery.",
   },
 ];
 
@@ -25,19 +25,20 @@ export default function CMSExperience() {
   return (
     <section className="border-t border-zinc-200 py-20 dark:border-zinc-800 sm:py-24">
       <div className="mx-auto max-w-6xl px-5 sm:px-6">
-        <div className="max-w-2xl">
+        <div className="max-w-3xl">
           <p className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-400 sm:text-sm">
-            CMS Experience
+            Enterprise CMS Expertise
           </p>
 
           <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-zinc-950 dark:text-white sm:mt-4 sm:text-4xl md:text-5xl">
-            Enterprise CMS experience across multiple platforms.
+            Building and supporting digital experiences across enterprise CMS
+            platforms.
           </h2>
 
           <p className="mt-5 text-base leading-7 text-zinc-600 dark:text-zinc-300 sm:mt-6 sm:text-lg sm:leading-8">
-            My experience spans enterprise content management, digital
-            experience delivery, production support, CMS migration, and
-            development across multiple platforms.
+            My CMS experience combines hands-on development, production
+            support, platform operations, migrations, and digital experience
+            delivery across enterprise environments.
           </p>
         </div>
 
@@ -52,7 +53,10 @@ export default function CMSExperience() {
                   {platform.name}
                 </h3>
 
-                <span className="text-zinc-300 transition group-hover:text-zinc-500 dark:text-zinc-700 dark:group-hover:text-zinc-500">
+                <span
+                  aria-hidden="true"
+                  className="text-zinc-300 transition group-hover:text-zinc-500 dark:text-zinc-700 dark:group-hover:text-zinc-500"
+                >
                   →
                 </span>
               </div>
