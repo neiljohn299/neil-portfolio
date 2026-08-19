@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
+import FooterWrapper from "@/components/FooterWrapper";
 
 export const metadata: Metadata = {
   title: {
@@ -52,7 +52,7 @@ export default function RootLayout({
       <body>
         <Navbar />
         {children}
-        <Footer />
+        <FooterWrapper />
       </body>
     </html>
   );
