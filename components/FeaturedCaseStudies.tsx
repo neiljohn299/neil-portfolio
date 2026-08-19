@@ -44,19 +44,19 @@ const featuredCaseStudies = [
 
 export default function FeaturedCaseStudies() {
   return (
-    <section className="border-t border-zinc-200 py-24">
-      <div className="mx-auto max-w-6xl px-6">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+    <section className="border-t border-zinc-200 py-20 dark:border-zinc-800 sm:py-24">
+      <div className="mx-auto max-w-6xl px-5 sm:px-6">
+        <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end md:gap-6">
           <div className="max-w-2xl">
-            <p className="text-sm font-medium uppercase tracking-[0.2em] text-zinc-500">
+            <p className="text-xs font-medium uppercase tracking-[0.2em] text-zinc-500 dark:text-zinc-400 sm:text-sm">
               Selected Work
             </p>
 
-            <h2 className="mt-4 text-4xl font-bold tracking-tight text-zinc-950 md:text-5xl">
+            <h2 className="mt-3 text-3xl font-bold leading-tight tracking-tight text-zinc-950 dark:text-white sm:mt-4 sm:text-4xl md:text-5xl">
               Experience backed by real projects.
             </h2>
 
-            <p className="mt-6 text-lg leading-8 text-zinc-600">
+            <p className="mt-5 text-base leading-7 text-zinc-600 dark:text-zinc-300 sm:mt-6 sm:text-lg sm:leading-8">
               A selection of enterprise CMS and digital experience work from
               my professional career.
             </p>
@@ -64,13 +64,13 @@ export default function FeaturedCaseStudies() {
 
           <Link
             href="/case-studies"
-            className="shrink-0 text-sm font-medium text-zinc-950 underline underline-offset-4 hover:text-zinc-500"
+            className="w-fit shrink-0 text-sm font-medium text-zinc-950 underline decoration-zinc-300 underline-offset-4 transition hover:text-zinc-500 hover:decoration-zinc-500 dark:text-white dark:decoration-zinc-700 dark:hover:text-zinc-300 dark:hover:decoration-zinc-500"
           >
             View all case studies →
           </Link>
         </div>
 
-        <div className="mt-12">
+        <div className="mt-10 sm:mt-12">
           {featuredCaseStudies.map((caseStudy) => (
             <CaseStudyCard
               key={caseStudy.number}
